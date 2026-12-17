@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>래건웹 | 보안 포트폴리오</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">>_ RAEGEONWEB</a>
+        <button class="mode">☀</button>
+        <button class="hamburger">☰</button>
+        <nav>
+            <ul class="menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="prompt">$ whoami</p>
+            <h1>래건웹<span class="cursor">_</span></h1>
+            <p class="typing">저는 <span id="typed"></span></p>
+            <p class="intro">보안전문가를 꿈꾸는 컴퓨터공학부 2학년입니다.</p>
+            <div class="buttons">
+                <a href="#projects" class="btn fill">작품 보기</a>
+                <a href="#contact" class="btn">연락하기</a>
+            </div>
+            <div class="down">↓</div>
+        </section>
+
+        <section id="about">
+            <h2 data-aos="fade-up">About</h2>
+            <div class="about">
+                <img src="images/래건웹3.png" alt="프로필 사진" class="photo" data-aos="fade-up">
+                <div class="terminal" data-aos="fade-up">
+                    <div class="bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><b>이름</b> 이래건</p>
+                        <p><b>전공</b> 컴퓨터공학부</p>
+                        <p><b>목표</b> 보안전문가</p>
+                        <p><b>관심</b> 웹이 동작하는 원리를 이해하고 안전한 서비스를 만드는 것</p>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes">
+                <div class="box" data-aos="fade-up">
+                    <span>웹</span>
+                    <h3>웹 개발</h3>
+                    <p>HTML, CSS, JavaScript로 화면을 만들고 동작을 붙입니다.</p>
+                </div>
+                <div class="box" data-aos="fade-up">
+                    <span>C#</span>
+                    <h3>프로그래밍</h3>
+                    <p>C# Windows Forms로 데스크톱 프로그램을 만듭니다.</p>
+                </div>
+                <div class="box" data-aos="fade-up">
+                    <span>🔒</span>
+                    <h3>보안</h3>
+                    <p>보안전문가를 목표로 컴퓨터공학을 공부하고 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 data-aos="fade-up">Skills</h2>
+            <div class="tabs">
+                <button class="tab active" data-tab="front">Web</button>
+                <button class="tab" data-tab="script">JavaScript</button>
+                <button class="tab" data-tab="program">Programming</button>
+            </div>
+            <ul class="panel active" id="front">
+                <li>
+                    <h3>HTML</h3>
+                    <p>시맨틱 태그로 문서 구조 작성</p>
+                </li>
+                <li>
+                    <h3>CSS</h3>
+                    <p>flex, 미디어 쿼리, 애니메이션</p>
+                </li>
+            </ul>
+            <ul class="panel" id="script">
+                <li>
+                    <h3>DOM</h3>
+                    <p>요소 선택과 내용·클래스 변경</p>
+                </li>
+                <li>
+                    <h3>이벤트</h3>
+                    <p>클릭, 스크롤, 키보드 입력 처리</p>
+                </li>
+                <li>
+                    <h3>라이브러리</h3>
+                    <p>AOS, Typed.js 연결</p>
+                </li>
+            </ul>
+            <ul class="panel" id="program">
+                <li>
+                    <h3>C#</h3>
+                    <p>Windows Forms 프로그램 작성</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="history">
+            <h2 data-aos="fade-up">History</h2>
+            <ul class="timeline">
+                <li data-aos="fade-up"><b>2026. 2학기</b>
+                    <p>C# Windows Forms 수업, MiniPhotoPro 제작</p>
+                </li>
+                <li data-aos="fade-up"><b>2026. 2학기</b>
+                    <p>웹프로그래밍 수업, 토스 비즈니스 클론코딩</p>
+                </li>
+                <li data-aos="fade-up"><b>2026. 12</b>
+                    <p>개인 포트폴리오 제작</p>
+                </li>
+                <li data-aos="fade-up"><b>NEXT</b>
+                    <p>보안전문가를 향해 공부하기</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2 data-aos="fade-up">Projects</h2>
+            <div class="tabs">
+                <button class="filter active" data-filter="all">전체</button>
+                <button class="filter" data-filter="web">웹</button>
+                <button class="filter" data-filter="program">C#</button>
+                <button class="filter" data-filter="unity">유니티</button>
+            </div>
+            <div class="cards">
+                <article class="card" data-category="program" data-title="MiniPhotoPro"
+                    data-desc="수업의 미니포토샵 예제를 확장한 이미지 편집 프로그램입니다." data-tag="C# · Windows Forms"
+                    data-img="images/래겁웹1.png">
+                    <img src="images/래겁웹1.png" alt="MiniPhotoPro 화면">
+                    <h3>MiniPhotoPro</h3>
+                    <p>C# · Windows Forms</p>
+                </article>
+                <article class="card" data-category="web" data-title="토스 비즈니스 클론코딩"
+                    data-desc="토스 비즈니스 페이지를 따라 만든 반응형 페이지입니다." data-tag="HTML · CSS" data-img="images/래건웹4.png">
+                    <img src="images/래건웹4.png" alt="토스 비즈니스 클론코딩 화면">
+                    <h3>토스 비즈니스 클론코딩</h3>
+                    <p>HTML · CSS</p>
+                </article>
+                <article class="card" data-category="unity" data-title="게임 제목" data-desc="게임 설명" data-tag="Unity · C#"
+                    data-img="images/래건웹2.png">
+                    <img src="images/래건웹2.png" alt="삼육 마을 프로젝트 화면">
+                    <h3>삼육마을 프로젝트</h3>
+                    <p>Unity · C#</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 data-aos="fade-up">Contact</h2>
+            <div class="boxes">
+                <div class="box" data-aos="fade-up">
+                    <span>✉</span>
+                    <h3>Email</h3>
+                    <p>draogon998o@gmail.com</p>
+                </div>
+                <div class="box" data-aos="fade-up">
+                    <span>⌘</span>
+                    <h3>GitHub</h3>
+                    <p>github.com/draogon998o-dotcom</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 래건웹</p>
+    </footer>
+
+    <div class="overlay">
+        <div class="modal">
+            <button class="close">✕</button>
+            <img class="modal-img" src="images/work1.png" alt="작품 이미지">
+            <h3 class="modal-title"></h3>
+            <p class="modal-tag"></p>
+            <p class="modal-desc"></p>
+        </div>
+    </div>
+
+    <button class="top">↑</button>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
